@@ -1,0 +1,24 @@
+# SupportFlow AI - Render Blueprint (optional)
+# Was made by Oleh Datsyk
+#
+# This file lets Render provision the service automatically via
+# "New +  -> Blueprint" if you prefer that over manually creating a Web
+# Service. It is entirely optional -- INSTRUCTION.md also documents the
+# manual setup path, which works just as well.
+
+services:
+  - type: web
+    name: supportflow-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ENVIRONMENT
+        value: production

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ app_name }} - {{ app_tagline }}</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%232a78d6%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 fill=%22white%22 text-anchor=%22middle%22 font-family=%22Arial%22>S</text></svg>">
+<link rel="stylesheet" href="/static/css/style.css">
+<script src="/static/js/vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<div id="toast-container"></div>
+
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-name">🎧 {{ app_name }}</div>
+      <div class="brand-tag">{{ app_tagline }}</div>
+    </div>
+    <nav class="sidebar-nav" id="sidebar-nav">
+      <div class="nav-item" data-route="dashboard"><span class="nav-icon">📊</span> Dashboard</div>
+      <div class="nav-item" data-route="tickets"><span class="nav-icon">🎫</span> Tickets</div>
+      <div class="nav-item" data-route="workflow"><span class="nav-icon">🔀</span> Workflow</div>
+      <div class="nav-item" data-route="knowledge-base"><span class="nav-icon">📚</span> Knowledge Base</div>
+      <div class="nav-item" data-route="human-review"><span class="nav-icon">🧑‍💻</span> Human Review</div>
+      <div class="nav-item" data-route="analytics"><span class="nav-icon">📈</span> Analytics</div>
+      <div class="nav-item" data-route="simulator"><span class="nav-icon">🧪</span> Customer Simulator</div>
+      <div class="nav-item" data-route="settings"><span class="nav-icon">⚙️</span> Settings</div>
+    </nav>
+    <div class="sidebar-footer">
+      {{ app_author }}<br>SupportFlow AI v1.0
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <div class="topbar">
+      <div class="flex-gap">
+        <button class="btn btn-ghost sidebar-toggle" id="sidebar-toggle-btn">☰</button>
+        <div>
+          <div class="topbar-title" id="page-title">Dashboard</div>
+          <div class="topbar-sub" id="page-subtitle">Overview of your support workflow</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="badge badge-provider" id="provider-indicator">Checking AI providers...</span>
+      </div>
+    </div>
+    <div class="page-content" id="page-content">
+      <div class="loading-inline"><div class="spinner"></div> Loading SupportFlow AI...</div>
+    </div>
+  </div>
+</div>
+
+<div id="drawer-root"></div>
+
+<script src="/static/js/api.js"></script>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
