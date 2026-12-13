@@ -1,5 +1,9 @@
 # SupportFlow AI
 
+> **Live demo:** [supportflow-ai-hjty.onrender.com](https://supportflow-ai-hjty.onrender.com) · **Repository:** [OlehDatsyk/supportflow-ai](https://github.com/OlehDatsyk/supportflow-ai)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 **AI Customer Support Workflow** - Was made by Oleh Datsyk
 
 SupportFlow AI is a real, working customer-support automation platform. A customer
