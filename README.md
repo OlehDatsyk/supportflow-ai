@@ -381,3 +381,7 @@ strictly required for the app to run.
 ---
 
 Was made by Oleh Datsyk.
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
